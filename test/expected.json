@@ -1,0 +1,116 @@
+{
+  "코드 J02": {
+    "total": 4,
+    "results": [
+      {
+        "table": "kcd",
+        "code": "J02",
+        "name": "급성 인두염"
+      },
+      {
+        "table": "kcd",
+        "code": "J02.0",
+        "name": "연쇄알균인두염"
+      },
+      {
+        "table": "kcd",
+        "code": "J02.8",
+        "name": "기타 명시된 병원체에 의한 급성 인두염"
+      },
+      {
+        "table": "kcd",
+        "code": "J02.9",
+        "name": "상세불명의 급성 인두염"
+      }
+    ]
+  },
+  "이름 급성 인두염": {
+    "total": 3,
+    "results": [
+      {
+        "table": "kcd",
+        "code": "J02",
+        "name": "급성 인두염"
+      },
+      {
+        "table": "kcd",
+        "code": "J02.9",
+        "name": "상세불명의 급성 인두염"
+      },
+      {
+        "table": "kcd",
+        "code": "J02.8",
+        "name": "기타 명시된 병원체에 의한 급성 인두염"
+      }
+    ]
+  },
+  "점 없는 코드 M6521": {
+    "total": 1,
+    "results": [
+      {
+        "table": "kcd",
+        "code": "M65.21",
+        "name": "석회성 힘줄염, 어깨부분"
+      }
+    ]
+  },
+  "예방접종 DTaP": {
+    "total": 6,
+    "results": [
+      {
+        "table": "vaccine",
+        "code": "DTAP-1",
+        "name": "디프테리아 · 파상풍 · 백일해(DTaP · Tdap) 1차"
+      },
+      {
+        "table": "vaccine",
+        "code": "DTAP-2",
+        "name": "디프테리아 · 파상풍 · 백일해(DTaP · Tdap) 2차"
+      },
+      {
+        "table": "vaccine",
+        "code": "DTAP-3",
+        "name": "디프테리아 · 파상풍 · 백일해(DTaP · Tdap) 3차"
+      },
+      {
+        "table": "vaccine",
+        "code": "DTAP-4",
+        "name": "디프테리아 · 파상풍 · 백일해(DTaP · Tdap) 4차"
+      },
+      {
+        "table": "vaccine",
+        "code": "DTAP-5",
+        "name": "디프테리아 · 파상풍 · 백일해(DTaP · Tdap) 5차"
+      },
+      {
+        "table": "vaccine",
+        "code": "DTAP-6",
+        "name": "디프테리아 · 파상풍 · 백일해(DTaP · Tdap) 6차"
+      }
+    ]
+  },
+  "항목 J02": {
+    "in_table": true,
+    "code": "J02",
+    "name": "급성 인두염",
+    "children": [
+      "J02.0",
+      "J02.8",
+      "J02.9"
+    ]
+  },
+  "없는 코드 J02.99": {
+    "in_table": false,
+    "code": "J02.99",
+    "nearest": "J02.9"
+  },
+  "DTaP 5차": {
+    "in_table": true,
+    "code": "DTAP-5",
+    "name": "디프테리아 · 파상풍 · 백일해(DTaP · Tdap)",
+    "age": "4~6세"
+  },
+  "여러 줄 글은 거절": {
+    "refused": true
+  }
+}

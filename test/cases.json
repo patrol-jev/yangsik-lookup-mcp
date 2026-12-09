@@ -1,0 +1,10 @@
+[
+  { "name": "코드 J02", "tool": "search_lookup", "arguments": { "query": "J02", "limit": 5 } },
+  { "name": "이름 급성 인두염", "tool": "search_lookup", "arguments": { "query": "급성 인두염", "table": "kcd", "limit": 3 } },
+  { "name": "점 없는 코드 M6521", "tool": "search_lookup", "arguments": { "query": "M6521", "limit": 1 } },
+  { "name": "예방접종 DTaP", "tool": "search_lookup", "arguments": { "query": "DTaP", "table": "vaccine" } },
+  { "name": "항목 J02", "tool": "get_entry", "arguments": { "table": "kcd", "code": "J02" } },
+  { "name": "없는 코드 J02.99", "tool": "get_entry", "arguments": { "table": "kcd", "code": "J02.99" } },
+  { "name": "DTaP 5차", "tool": "get_entry", "arguments": { "table": "vaccine", "code": "DTAP-5" } },
+  { "name": "여러 줄 글은 거절", "tool": "search_lookup", "arguments": { "query": "첫 줄\n둘째 줄" }, "refused": true }
+]

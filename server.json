@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "kr.ai.patrol/yangsik-lookup",
+  "title": "기준표 찾기 (Reference Table Lookup)",
+  "description": "Code, not a model, looks up a code or name in public Korean reference tables and returns the entry with its edition date and source.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/patrol-jev/yangsik-lookup-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/patrol-jev/yangsik-lookup-mcp/main/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "600x600"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://patrol.ai.kr/yangsik/lookup/mcp"
+    }
+  ]
+}

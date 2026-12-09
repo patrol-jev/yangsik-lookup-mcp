@@ -1,0 +1,7 @@
+scratch-*
+*.hwpx
+*.hwp
+*.pem
+.env*
+.claude/
+node_modules/
